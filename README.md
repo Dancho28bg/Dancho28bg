@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi, I'm Yordan Rusev 👋
 
-<!--
-**Dancho28bg/Dancho28bg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Software Development Student at Syddansk Erhvervsakademi (SEA), Esbjerg  
+💻 Backend-focused developer with full-stack capabilities  
+🚀 Passionate about clean architecture, scalable systems, and continuous learning  
 
-Here are some ideas to get you started:
+## 🛠 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Backend**
+- C#, ASP.NET Core
+- Java
+- Entity Framework
+- RESTful APIs & WebSocket APIs
+- JWT Authentication & Authorization
+- Microservices Architecture
+- xUnit
+
+**Frontend**
+- React
+- TypeScript
+- HTML
+- CSS
+
+**Database**
+- PostgreSQL
+- MySQL
+- Microsoft SQL Server
+
+**Networking & Security**
+- Cisco CCNA (Routing, Switching, IP, Security fundamentals)
+
+**DevOps & Tools**
+- Docker
+- Git
+- GitHub
+
+## 💼 Experience
+- Backend Developer Intern – Worked with real-world systems in a team environment
+
+## 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/yordan-rusev-7407112b2/
+- Email: y.rusev28@gmail.com
+
+---
+
+Always building. Always improving.
